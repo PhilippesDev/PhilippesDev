@@ -1,4 +1,4 @@
-# Hi, I’m Philippe Mirindi (@PhilippesDev) 
+# Hi, I’m Philippe Mirindi (PHP developer)
 
 ###  Software Engineer
 
@@ -7,7 +7,7 @@ I am a versatile **Software Developer** and **AI Enthusiast** with a focus on bu
 ---
 
 ###  Technical Arsenal
-**Languages:** Python (AI/Automation), PHP (Laravel), C#, C++, JavaScript (React).
+**Languages:** PHP (Laravel), C#, C++, JavaScript (React) , Python (AI/Automation), .
 **Specialties:** Full-Stack Web Development, Data Architecture, and AI Model Training.
  **Current Focus:** Mastering **Connected Objects (IoT)** and refining **AI Sentiment Analysis** models.
 
@@ -20,12 +20,7 @@ I’m open to collaborating on any kind of project within my scope. I am a colla
  **How to reach me:**
 * **Email:** lukogophilippe26@gmail.com
 * **Location:** Goma, DRC 🌍 
-* **LinkedIn:** https://www.linkedin.com/in/lukogo-philippe-234616286/
+* **LinkedIn:** www.linkedin.com/in/philippe-mirindi-l-234616286/
 
----
-*"Turning complex data into intelligent, scalable solutions."*
 
-<!---
-PhilippesDev/PhilippesDev is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
